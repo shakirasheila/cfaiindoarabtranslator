@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI IndoArab Translator - Ibadah di Tanah Suci Lebih Tenang & Bermakna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '532823088728653');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=532823088728653&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      --font-main: 'Poppins', sans-serif;
+      --bg-green-dark: #0b3b24;
+      --bg-green-card: #15803d;
+      --bg-green-faq: #14532d;
+      --color-yellow: #ffeb3b;
+      --color-green-light: #4ade80;
+      --color-orange: #ea580c;
+      --color-amber: #f59e0b;
+      --color-text-dark: #1f2937;
+      --color-text-heading: #111827;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-main);
+      color: var(--color-text-dark);
+      background-color: #ffffff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Section 1: Hero */
+    .section-hero {
+      background-color: var(--bg-green-dark);
+      padding: 40px 15px 140px 15px;
+      position: relative;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .logo-img {
+      width: 20%;
+      margin: 0 auto 20px auto;
+    }
+
+    .hero-headline {
+      color: var(--color-yellow);
+      font-size: 40px;
+      line-height: 1.35;
+      font-weight: 700;
+      margin: 20px 0 15px 0;
+    }
+
+    .hero-subheadline {
+      color: #ffffff;
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .hero-kicker {
+      color: #e0f2f1;
+      font-size: 22px;
+      font-weight: 500;
+      margin: 30px 0 5px 0;
+    }
+
+    .hero-brand {
+      color: var(--color-green-light);
+      font-size: 58px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .hero-desc {
+      color: #ffffff;
+      font-size: 19px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .section-label-yellow {
+      color: var(--color-yellow);
+      font-size: 22px;
+      font-weight: 700;
+      margin: 25px 0 15px 0;
+      text-align: center;
+    }
+
+    .video-wrapper-916 {
+      width: 340px;
+      max-width: 100%;
+      margin: 0 auto 25px auto;
+      position: relative;
+      aspect-ratio: 9 / 16;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .video-wrapper-916 iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .hero-showcase-img {
+      margin: 0 auto 20px auto;
+      border-radius: 12px;
+    }
+
+    .hero-showcase-img.medium-large {
+      max-width: 768px;
+      width: 100%;
+    }
+
+    .btn-amber {
+      display: inline-block;
+      background-color: var(--color-amber);
+      color: #000000;
+      font-family: var(--font-main);
+      font-size: 18px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 16px 36px;
+      border-radius: 50px;
+      margin-top: 20px;
+      transition: transform 0.2s, opacity 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-amber:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    /* Shape Divider Mountains (Bottom of Hero) */
+    .shape-divider-bottom {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .shape-divider-bottom svg {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 65px;
+    }
+
+    .shape-divider-bottom .shape-fill {
+      fill: #FFFFFF;
+    }
+
+    /* Section 2: Problem Card */
+    .section-problem {
+      background-color: #FFFFFF;
+      padding: 20px 15px 30px 15px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .problem-card {
+      background-color: #FFFFFF;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+      margin-top: -90px;
+      padding: 30px 25px;
+    }
+
+    .problem-img {
+      max-width: 300px;
+      margin: 20px auto;
+      border-radius: 12px;
+    }
+
+    .problem-card h3 {
+      color: var(--color-text-heading);
+      font-weight: 700;
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .problem-card ul {
+      line-height: 1.8;
+      color: #374151;
+      font-size: 18px;
+      padding-left: 22px;
+    }
+
+    .problem-card ul li {
+      margin-bottom: 8px;
+    }
+
+    .solution-callout {
+      background-color: #ecfdf5;
+      border-left: 5px solid #10b981;
+      padding: 18px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    .solution-callout p {
+      margin: 0;
+      color: #065f46;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Section 3: How It Works */
+    .section-steps {
+      background-color: #f9fafb;
+      padding: 40px 15px;
+    }
+
+    .section-title-dark {
+      text-align: center;
+      color: var(--color-text-heading);
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .step-item {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      font-size: 18px;
+      color: var(--color-text-dark);
+      line-height: 1.6;
+    }
+
+    /* Section 4: Benefits */
+    .section-benefits {
+      background-color: #FFFFFF;
+      padding: 40px 15px;
+    }
+
+    .section-benefits .section-title-dark {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .benefits-list {
+      list-style: none;
+      padding-left: 0;
+      line-height: 2;
+      font-size: 18px;
+      color: var(--color-text-dark);
+    }
+
+    .benefits-list li {
+      margin-bottom: 10px;
+    }
+
+    /* Section 5: Pricing, Testimonials, FAQ */
+    .section-promo {
+      background-color: var(--bg-green-dark);
+      padding: 60px 15px 60px 15px;
+      position: relative;
+    }
+
+    .shape-divider-top {
+      position: absolute;
+      top: -1px;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .shape-divider-top svg {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 40px;
+    }
+
+    .shape-divider-top .shape-fill {
+      fill: #FFFFFF;
+    }
+
+    .pricing-container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      background-color: #ffffff;
+      border: 3px solid #fbbf24;
+      border-radius: 16px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+      padding-bottom: 30px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .pricing-header {
+      background-color: var(--bg-green-card);
+      color: #ffffff;
+      font-size: 26px;
+      font-weight: 700;
+      padding: 22px 15px;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .pricing-body {
+      padding: 20px 25px 5px 25px;
+      text-align: left;
+      color: var(--color-text-dark);
+      font-size: 16px;
+    }
+
+    .pricing-body p.pricing-subtitle {
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .pricing-body ul {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      padding-left: 22px;
+    }
+
+    .price-normal {
+      text-align: center;
+      color: #dc2626;
+      font-size: 22px;
+      text-decoration: line-through;
+      margin: 10px 20px 5px 20px;
+      font-weight: 600;
+    }
+
+    .price-promo {
+      text-align: center;
+      color: #15803d;
+      font-size: 34px;
+      font-weight: 700;
+      margin: 0 20px 5px 20px;
+    }
+
+    .price-note {
+      text-align: center;
+      color: #4b5563;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .btn-checkout {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--color-orange);
+      color: #ffffff;
+      font-family: var(--font-main);
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 18px 34px;
+      border-radius: 10px;
+      margin: 5px 15px;
+      transition: transform 0.2s, background-color 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-checkout:hover {
+      background-color: #c2410c;
+      transform: translateY(-2px);
+    }
+
+    .pricing-urgency {
+      text-align: center;
+      color: #1e3a8a;
+      font-size: 15px;
+      padding: 15px 20px 0 20px;
+    }
+
+    .spacer-43 {
+      height: 43px;
+    }
+
+    .section-title-white {
+      text-align: center;
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    /* Testimonial Carousel */
+    .carousel-wrapper {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto 45px auto;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.4s ease;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      padding: 0 10px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .carousel-slide img {
+      max-height: 550px;
+      width: auto;
+      border-radius: 12px;
+      object-fit: contain;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: #ffffff;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 5;
+    }
+
+    .carousel-btn.prev { left: 10px; }
+    .carousel-btn.next { right: 10px; }
+
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .carousel-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.4);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .carousel-dot.active {
+      background: #ffffff;
+    }
+
+    /* FAQ Accordion / Toggle */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      border: 1px solid #15803d;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background-color: var(--bg-green-faq);
+      color: #FFFFFF;
+      font-family: var(--font-main);
+      font-size: 18px;
+      font-weight: 600;
+      text-align: left;
+      padding: 16px 20px;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq-icon {
+      display: inline-block;
+      transition: transform 0.25s ease;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(-90deg);
+    }
+
+    .faq-answer {
+      background-color: #FFFFFF;
+      color: var(--color-text-dark);
+      font-size: 17px;
+      line-height: 1.7;
+      padding: 0 20px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    .faq-item.active .faq-answer {
+      padding: 18px 20px;
+      max-height: 500px;
+    }
+
+    /* Footer */
+    .section-footer {
+      background-color: #ffffff;
+      padding: 20px 15px;
+      text-align: center;
+    }
+
+    .footer-text {
+      color: #4b5563;
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    /* Responsive Mobile */
+    @media (max-width: 767px) {
+      .logo-img { width: 35%; }
+      .hero-headline { font-size: 26px; }
+      .hero-subheadline { font-size: 16px; }
+      .hero-kicker { font-size: 16px; }
+      .hero-brand { font-size: 32px; }
+      .hero-desc { font-size: 16px; }
+      .section-label-yellow { font-size: 18px; }
+      .problem-card { margin-top: -60px; padding: 25px 18px; }
+      .problem-card ul,
+      .solution-callout p,
+      .step-item,
+      .benefits-list { font-size: 16px; }
+      .section-title-dark,
+      .section-benefits .section-title-dark,
+      .section-title-white { font-size: 22px; }
+      .pricing-header { font-size: 20px; }
+      .price-promo { font-size: 26px; }
+      .btn-checkout { font-size: 17px; padding: 15px 22px; width: calc(100% - 30px); }
+      .faq-question { font-size: 16px; }
+      .faq-answer { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Section 1: Hero -->
+  <section class="section-hero">
+    <div class="container">
+      <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/logo-ppa-white-1.png" alt="Logo PPA" class="logo-img">
+      
+      <h1 class="hero-headline">Khawatir Tersesat Karena Tertinggal Rombongan Saat Umroh / Haji, atau Anda Berencana Umroh Mandiri ? 😵</h1>
+      
+      <p class="hero-subheadline">
+        Kini Anda bisa berkomunikasi langsung dengan orang Arab secara lancar <strong>sekaligus bisa menerjemahkan papan petunjuk, menu makanan, hingga tulisan Arab lewat kamera HP</strong>—tanpa perlu les bahasa Arab.
+      </p>
+
+      <h2 class="hero-kicker">Ibadah di Tanah Suci Lebih Tenang &amp; Bermakna Bersama:</h2>
+      <h2 class="hero-brand">AI IndoArab Translator</h2>
+
+      <p class="hero-desc">
+        <strong>AI IndoArab Translator</strong> adalah aplikasi pintar di smartphone Anda yang menggabungkan <strong>Penerjemah Suara 2 Arah (Bahasa Arab ↔ Bahasa Indonesia)</strong> dan fitur&nbsp;<strong>Foto Tarjim (Penerjemah Kamera/Gambar)</strong>. Cukup bicara atau jepret tulisan Arab di sekitar Anda, hasil terjemahan langsung muncul secara instan!
+      </p>
+
+      <h3 class="section-label-yellow">👇 Tonton Video Demo Singkatnya di Bawah Ini:</h3>
+
+      <div class="video-wrapper-916">
+        <iframe 
+          src="https://www.youtube.com/embed/w-Ag8rNwboo?rel=0" 
+          title="Demo AI IndoArab Translator" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <h3 class="section-label-yellow">👇 Kepo apa makna kaligrafi di makam Rasulullah seperti ini ?</h3>
+      <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/raudhah.jpg" alt="Kaligrafi Raudhah" class="hero-showcase-img">
+
+      <h3 class="section-label-yellow">👇 Ini jawaban dari aplikasi AI IndoArab Translator :</h3>
+      <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/foto-tarjim.jpg" alt="Hasil Foto Tarjim AI IndoArab Translator" class="hero-showcase-img medium-large">
+
+      <div>
+        <a href="#harga-promo" class="btn-amber">Dapatkan Aplikasinya Sekarang (Promo 97rb)</a>
+      </div>
+    </div>
+
+    <div class="shape-divider-bottom">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+        <path class="shape-fill" opacity="0.33" d="M473,67.3c-203.9,88.3-263.1-34-320.3,0C66,119.1,0,59.7,0,59.7V0h1000v59.7 c0,0-62.1,26.1-94.9,29.3c-32.8,3.3-62.8-12.3-75.8-22.1C806,49.6,745.3,8.7,694.9,4.7S492.4,59,473,67.3z"></path>
+        <path class="shape-fill" opacity="0.66" d="M734,67.3c-45.5,0-77.2-23.2-129.1-39.1c-28.6-8.7-150.3-10.1-254,39.1 s-91.7-34.4-149.2,0C115.7,118.3,0,39.8,0,39.8V0h1000v36.5c0,0-28.2-18.5-92.1-18.5C810.2,18.1,775.7,67.3,734,67.3z"></path>
+        <path class="shape-fill" d="M766.1,28.9c-200-57.5-266,65.5-395.1,19.5C242,1.8,242,5.4,184.8,20.6C128,35.8,132.3,44.9,89.9,52.5C28.6,63.7,0,0,0,0 h1000c0,0-9.9,40.9-83.6,48.1S829.6,47,766.1,28.9z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Section 2: Problem Card -->
+  <section class="section-problem">
+    <div class="container">
+      <div class="problem-card">
+        <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/Gemini_Generated_Image_isdv2oisdv2oisdv-1.png" alt="Ilustrasi Jamaah Umroh" class="problem-img">
+        
+        <h3>Pernahkah Anda Membayangkan Situasi Ini di Tanah Suci?</h3>
+        <ul>
+          <li><strong>Bingung membaca papan petunjuk jalan</strong>, nomor pintu Masjidil Haram/Nabawi, aturan hotel, atau rambu berbahasa Arab tanpa tulisan Latin.</li>
+          <li><strong>Ragu saat memesan makanan atau membeli obat</strong> karena kemasan dan daftar menunya full huruf Arab gundul.</li>
+          <li><strong>Panik saat terpisah dari rombongan</strong> dan kesulitan bertanya arah ke petugas atau warga setempat karena kendala bahasa.</li>
+          <li><strong>Kesulitan menawar harga</strong> saat belanja oleh-oleh di sekitar area Masjid.</li>
+          <li><strong>Pakai aplikasi penerjemah biasa:</strong> terlalu ribet mengetik huruf Arab, terjemahan kaku, penuh iklan, dan bingung dengan dialek lokal Arab Saudi.</li>
+        </ul>
+
+        <div class="solution-callout">
+          <p>Dengan <strong>AI IndoArab Translator</strong>, cukup <strong>tekan tombol untuk bicara</strong> (terjemahan suara dua arah Indonesia ↔ Arab) atau <strong>foto tulisan Arab dengan kamera HP (Foto Tarjim)</strong>. Semuanya diterjemahkan otomatis secara <em>real-time</em>, akurat, dan <strong>100% bebas iklan</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: How It Works -->
+  <section class="section-steps">
+    <div class="container">
+      <h2 class="section-title-dark">Sangat Mudah Digunakan (Ramah Orang Tua &amp; Anti-Gaptek)</h2>
+      <div class="steps-list">
+        <div class="step-item">
+          <strong>1️⃣ Buka Aplikasi di Layar HP</strong><br>
+          Tanpa pengaturan teknis yang rumit. Pilih langsung mode <strong>Penerjemah Suara</strong> untuk ngobrol atau mode <strong>Foto Tarjim</strong> untuk baca tulisan Arab.
+        </div>
+        <div class="step-item">
+          <strong>2️⃣ Tekan &amp; Bicara (Untuk Percakapan Langsung)</strong><br>
+          Ucapkan kalimat dalam Bahasa Indonesia (atau dekatkan ke lawan bicara Arab), aplikasi akan menerjemahkan suara plus teks dua arah secara bergantian.
+        </div>
+        <div class="step-item">
+          <strong>3️⃣ Jepret / Unggah Foto&nbsp;</strong><br>
+          Arahkan kamera ke papan petunjuk, kaligrafi, menu restoran, atau etiket obat berbahasa Arab—aplikasi langsung menampilkan teks Arab berharakat, cara baca Latin, terjemahan Indonesia, beserta penjelasan konteksnya.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Benefits -->
+  <section class="section-benefits">
+    <div class="container">
+      <h2 class="section-title-dark">🎯 Kenapa Jamaah Memilih AI IndoArab Translator?</h2>
+      <ul class="benefits-list">
+        <li>🔁 <strong>Terjemahan Suara Dua Arah :</strong> Menterjemah percakapan Indonesia ke Arab dan Arab ke Indonesia secara bergantian dengan suara alami.</li>
+        <li>📸 <strong>Fitur Foto Tarjim (Penerjemah Visual):</strong> Cukup foto papan jalan, menu makanan, rambu Masjid, hingga kemasan obat. Otomatis aplikasi akan melengkapi menjadi&nbsp;<em>teks Arab berharakat, cara baca Latin, terjemahan, &amp; konteks penggunaan</em>.</li>
+        <li>🕋 <strong>Paham Bahasa Arab Fushah &amp; Ammiyah:</strong> Mengerti bahasa resmi maupun dialek percakapan sehari-hari penduduk lokal Arab Saudi.</li>
+        <li>📖 <strong>Multifungsi untuk Ibadah &amp; Belajar:</strong> Bisa juga digunakan untuk memfoto dan memahami arti kutipan doa, plang sejarah di Tanah Suci, maupun ayat/hadits.</li>
+        <li>🚫 <strong>100% Tanpa Iklan &amp; Tanpa Biaya Bulanan:</strong> Cukup sekali bayar, tidak ada iklan pop-up yang mengganggu kekhusyukan dan momen penting Anda.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Section 5: Pricing, Testimonials & FAQ -->
+  <section id="harga-promo" class="section-promo">
+    <div class="shape-divider-top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+        <path class="shape-fill" d="M500,97C126.7,96.3,0.8,19.8,0,0v100l1000,0V1C1000,19.4,873.3,97.8,500,97z"></path>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="pricing-container">
+        <div class="pricing-card">
+          <div class="pricing-header">PENAWARAN KHUSUS JAMAAH</div>
+          
+          <div class="pricing-body">
+            <p class="pricing-subtitle">Apa Saja yang Anda Dapatkan Hari Ini?</p>
+            <ul>
+              <li>✅ <strong>Akses Penuh Aplikasi AI IndoArab Translator</strong> (Bisa dipasang langsung di layar utama HP Android &amp; iPhone)</li>
+              <li>✅ <strong>Fitur Penerjemah Suara 2 Arah (Indonesia ↔ Arab)</strong> dengan respon cepat &amp; alami</li>
+              <li>✅ <strong>Fitur Foto Tarjim</strong> (Terjemahkan papan petunjuk, menu, &amp; tulisan Arab via kamera + cara baca &amp; konteks)</li>
+              <li>✅ <strong>Panduan Instalasi &amp; Cara Pakai Praktis</strong> (<span style="text-decoration: underline;">+</span> 3 Menit Langsung Bisa)</li>
+              <li>🎁 <strong>Bonus &amp; Garansi:</strong> Garansi Bantuan Instalasi via WhatsApp Admin Sampai Berhasil + Bebas Iklan Selamanya</li>
+            </ul>
+          </div>
+
+          <div class="price-normal">Harga Normal Rp 197.000</div>
+          <div class="price-promo">🔥 Hari Ini Cukup Rp 97.000</div>
+          <p class="price-note">(Sekali bayar saja • Tidak ada biaya langganan bulanan)</p>
+
+          <a href="https://digitalbait.myscalev.com/ai-indoarab-translator" class="btn-checkout" id="btn-checkout-main">
+            &raquo; Ya, Saya Mau Amankan Harga Promo
+          </a>
+
+          <p class="pricing-urgency">
+            <strong><em>Menjelang keberangkatan, biasanya banyak urusan ini itu yang menyita perhatian. Menyegerakan sekarang juga adalah perlindungan kecil agar perjalanan ibadah Anda berjalan jauh lebih tenang, lancar, dan menentramkan.</em></strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="spacer-43"></div>
+
+      <!-- Testimonials -->
+      <h2 class="section-title-white">Testimoni Pengguna :</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Sebelumnya">&#10094;</button>
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide">
+            <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/Testi-1.jpg" alt="Testimoni 1">
+          </div>
+          <div class="carousel-slide">
+            <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/Testi-3.jpg" alt="Testimoni 3">
+          </div>
+          <div class="carousel-slide">
+            <img src="https://cbn.digitalbait.online/wp-content/uploads/2026/12/Testi-2.jpg" alt="Testimoni 2">
+          </div>
+        </div>
+        <button class="carousel-btn next" aria-label="Selanjutnya">&#10095;</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+
+      <!-- FAQ -->
+      <h2 class="section-title-white">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-icon">▶</span>
+            <span>Bagaimana cara kerja fitur Foto Tarjim?</span>
+          </button>
+          <div class="faq-answer">
+            <p>Cukup buka tab/menu <strong>Foto Tarjim</strong> di dalam aplikasi, lalu ambil foto langsung menggunakan kamera HP atau pilih gambar dari galeri (seperti papan petunjuk jalan, kaligrafi, menu restoran, plang pintu masjid, atau kemasan obat). Dalam hitungan detik, AI akan menampilkan <strong>teks Arab berharakat, cara baca (transliterasi Latin), terjemahan Bahasa Indonesia, serta penjelasan konteksnya</strong> agar Anda tidak salah paham.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-icon">▶</span>
+            <span>Bagaimana spesifikasi HP yang diperlukan?</span>
+          </button>
+          <div class="faq-answer">
+            <p>Aplikasi ini berjalan sangat ringan di hampir semua smartphone berbasis <strong>Android maupun iPhone (iOS)</strong> tanpa membebani memori HP, asalkan terhubung dengan koneksi internet (Wi-Fi hotel maupun paket data roaming/kartu lokal Saudi).</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-icon">▶</span>
+            <span>Bentuk produknya seperti apa &amp; bagaimana cara instalnya?</span>
+          </button>
+          <div class="faq-answer">
+            <p>Produk berupa Web App pintar yang bisa langsung dipasang (<em>Add to Home Screen</em>) ke layar utama HP Anda layaknya aplikasi pada umumnya. Setelah pemesanan, Anda akan mendapatkan panduan video langkah demi langkah yang sangat mudah diikuti bahkan bagi orang tua atau yang kurang paham teknologi.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-icon">▶</span>
+            <span>Berapa lama masa aktif aplikasinya?</span>
+          </button>
+          <div class="faq-answer">
+            <p>Aplikasi ini didukung oleh infrastruktur AI global yang stabil tanpa biaya langganan bulanan. Anda bisa menggunakannya untuk persiapan manasik saat ini, selama perjalanan Umroh/Haji, hingga perjalanan berikutnya.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-icon">▶</span>
+            <span>Bagaimana jika saya kesulitan saat instalasi? Apakah ada garansi?</span>
+          </button>
+          <div class="faq-answer">
+            <p>Karena sifatnya produk digital yang langsung diaktifkan untuk perangkat Anda, dana tidak dapat dikembalikan setelah akses diberikan. Namun, kami memberikan <strong>Garansi Bantuan 100% Sampai Aplikasi Berhasil Terpasang &amp; Berjalan Normal</strong> di HP Anda melalui tim support WhatsApp kami.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section-footer">
+    <div class="container">
+      <p class="footer-text">Copyright © 2026 AI IndoArab Translator. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Meta Pixel InitiateCheckout Event on Checkout Button
+    const checkoutBtn = document.getElementById('btn-checkout-main');
+    if (checkoutBtn) {
+      checkoutBtn.addEventListener('click', function() {
+        if (typeof fbq === 'function') {
+          fbq('track', 'InitiateCheckout', {
+            value: 97000,
+            currency: 'IDR',
+            content_name: 'AI IndoArab Translator'
+          });
+        }
+      });
+    }
+
+    // Testimonial Carousel
+    const track = document.getElementById('carouselTrack');
+    const slides = track ? Array.from(track.children) : [];
+    const dotsContainer = document.getElementById('carouselDots');
+    const prevBtn = document.querySelector('.carousel-btn.prev');
+    const nextBtn = document.querySelector('.carousel-btn.next');
+    let currentIndex = 0;
+
+    if (slides.length > 0 && dotsContainer) {
+      slides.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.classList.add('carousel-dot');
+        if (idx === 0) dot.classList.add('active');
+        dot.setAttribute('aria-label', 'Slide ' + (idx + 1));
+        dot.addEventListener('click', () => goToSlide(idx));
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = Array.from(dotsContainer.children);
+
+      function goToSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        dots.forEach((d, i) => d.classList.toggle('active', i === currentIndex));
+      }
+
+      prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
+      nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+
+      // Auto-advance every 5 seconds
+      setInterval(() => goToSlide(currentIndex + 1), 5000);
+    }
+
+    // FAQ Toggle Accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
